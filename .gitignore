@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Environment Variables (KRİTİK)
+.env
+
+# Database & RAG Data
+database/*.db
+data/chroma_db/
+
+# IDEs
+.vscode/
+
+# OS
+.DS_Store
