@@ -1,0 +1,65 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "🔧 Setup (İlk Kurulum)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/setup.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "🤖 Orchestrator Test",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/orchestrator.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "💬 Communicator Agent Test",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/agents/communicator_agent.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "⚙️ Operation Agent Test",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/agents/operation_agent.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "📊 Supply Chain Agent Test",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/agents/supply_chain_agent.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "📦 Database Test",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/database/db_manager.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "🔍 RAG Engine Test",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/rag/rag_engine.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "📱 WhatsApp Webhook",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/whatsapp_webhook.py",
+            "console": "integratedTerminal",
+            "env": {
+                "FLASK_ENV": "development"
+            }
+        }
+    ]
+}

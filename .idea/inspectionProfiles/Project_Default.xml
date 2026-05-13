@@ -1,0 +1,30 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <value>
+          <list size="9">
+            <item index="0" class="java.lang.String" itemvalue="geopy" />
+            <item index="1" class="java.lang.String" itemvalue="folium" />
+            <item index="2" class="java.lang.String" itemvalue="osmium" />
+            <item index="3" class="java.lang.String" itemvalue="logging" />
+            <item index="4" class="java.lang.String" itemvalue="xmltodict" />
+            <item index="5" class="java.lang.String" itemvalue="chromadb" />
+            <item index="6" class="java.lang.String" itemvalue="zeep" />
+            <item index="7" class="java.lang.String" itemvalue="google-generativeai" />
+            <item index="8" class="java.lang.String" itemvalue="sentence-transformers" />
+          </list>
+        </value>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="keras.api.utils.np_utils" />
+          <option value="tensorflow.python.keras.applications" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
